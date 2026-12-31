@@ -1,11 +1,10 @@
 // Problem: Palindrome Linked List
 // Platform: leetcode
-// Contest: Easy
 // Rating/Difficulty: Easy
-// Language: Java
+// Language: java
 // Verdict: Accepted
-// URL: https://leetcode.com/problems/palindrome-linked-list/submissions/2227829974/
-// Solved on: 2026-12-30T04:11:55.496Z
+// URL: https://leetcode.com/problems/palindrome-linked-list/
+// Solved on: 2026-12-31T17:35:17.719Z
 
 /**
  * Definition for singly-linked list.
