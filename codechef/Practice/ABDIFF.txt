@@ -1,0 +1,8 @@
+// Problem: ABDIFF
+// Platform: codechef
+// Language: ​​
+// Verdict: Accepted
+// URL: https://www.codechef.com/practice/course/python/PPY04/problems/ABDIFF
+// Solved on: 2026-12-31T17:44:59.136Z
+
+# cook your dish here
