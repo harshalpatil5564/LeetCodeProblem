@@ -4,7 +4,7 @@
 // Language: java
 // Verdict: Accepted
 // URL: https://leetcode.com/problems/palindrome-linked-list/
-// Solved on: 2026-12-31T17:35:17.719Z
+// Solved on: 2027-01-01T17:33:57.946Z
 
 /**
  * Definition for singly-linked list.
